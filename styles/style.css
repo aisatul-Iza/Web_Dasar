@@ -1,0 +1,332 @@
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth;}
+
+body {
+    font-family: sans-serif;
+    background-color: #e4dbcc;
+    padding: 0;
+    margin: 0;
+    line-height: 1.6;
+}
+
+header { display: block; }
+
+h2, h3 {
+    color: #CBA95C;
+    text-align: center;
+}
+
+h2, .container { font-family: 'Cinzel', serif; }
+
+.container {
+    background-color: #000;
+    color: #CBA95C;
+    font-size: 30px;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+nav {
+    background-color: #333333;
+    padding: 5px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+nav ul {
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    flex-wrap: wrap;
+}
+
+nav li { list-style-type: none; }
+
+nav a {
+    display: block;
+    font-size: 18px;
+    font-weight: 400;
+    text-decoration: none;
+    color: #CBA95C;
+    padding: 8px 5px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    font-weight: bold;
+    color: #fff;
+}
+
+main {
+    padding: 20px;
+    display: flex;
+    gap: 1.5rem;
+    max-width: 1400px;
+    margin: auto;
+    align-items: flex-start;
+}
+
+#content {
+    float: none;
+    width: 70%;
+    min-width: 0;
+}
+
+aside {
+    float: none;
+    width: 30%;
+    padding-left: 0;
+}
+
+.beranda,
+.about,
+.card,
+.profile {
+    background-color: #fff;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.15);
+    border-radius: 8px;
+}
+
+.beranda,
+.about {
+    overflow: hidden;
+    text-align: justify;
+    padding: 30px;
+    margin-top: 20px;
+}
+
+.beranda img {
+    float: left;
+    width: 250px;
+    max-width: 40%;
+    height: auto;
+    padding: 0 20px 15px 0;
+}
+
+.about img {
+    float: right;
+    width: 250px;
+    max-width: 40%;
+    height: auto;
+    padding: 0 0 15px 20px;
+}
+
+.card {
+    padding: 30px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.produk-list {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.produk-item {
+    text-align: center;
+    flex: 1 1 200px;
+    max-width: 250px;
+}
+
+.images {
+    width: 200px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.images:hover {
+    transform: scale(1.05);
+}
+
+.profile {
+    padding: 30px;
+    margin-top: 20px;
+}
+
+.profile header {
+    text-align: center;
+}
+
+.profile img {
+    width: 200px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.profile table {
+    font-size: 14px;
+    width: 100%;
+    margin-top: 10px;
+    border-collapse: collapse;
+}
+
+.profile table th,
+.profile table td {
+    text-align: left;
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+}
+
+footer {
+    padding: 20px;
+    color: #CBA95C;
+    background-color: #000;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+@media screen and (max-width: 1000px) {
+    main {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    #content,
+    aside {
+        width: 100%;
+        padding: 0;
+    }
+
+    aside {
+        margin-top: 0;
+    }
+
+    nav ul {
+        gap: 1.5rem;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .container {
+        font-size: 24px;
+        padding: 35px 15px;
+    }
+
+    nav {
+        padding: 5px 10px;
+    }
+
+    nav ul {
+        gap: 0.5rem 1rem;
+    }
+
+    nav a {
+        font-size: 16px;
+        padding: 6px 4px;
+    }
+
+    .beranda,
+    .about,
+    .card,
+    .profile {
+        padding: 20px;
+    }
+
+    .beranda img,
+    .about img {
+        float: none;
+        display: block;
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto 20px;
+        padding: 0;
+    }
+
+    .beranda,
+    .about {
+        text-align: left;
+    }
+
+    .produk-list {
+        gap: 15px;
+    }
+
+    .produk-item {
+        flex: 1 1 150px;
+        max-width: 200px;
+    }
+
+    .images {
+        width: 100%;
+        max-width: 180px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .container {
+        font-size: 20px;
+        padding: 25px 10px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    nav li {
+        width: 100%;
+        text-align: center;
+    }
+
+    nav a {
+        font-size: 15px;
+        padding: 7px;
+    }
+
+    main {
+        padding: 10px;
+    }
+
+    .beranda,
+    .about,
+    .card,
+    .profile {
+        padding: 15px;
+        margin-top: 15px;
+    }
+
+    .beranda img,
+    .about img {
+        max-width: 100%;
+    }
+
+    .produk-list {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .produk-item {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    .images {
+        max-width: 200px;
+    }
+
+    .profile table {
+        font-size: 13px;
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    footer {
+        padding: 15px 10px;
+        font-size: 14px;
+    }
+}
